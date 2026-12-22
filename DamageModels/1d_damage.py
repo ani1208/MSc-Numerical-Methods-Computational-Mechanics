@@ -218,4 +218,4 @@ plt.title('(e) Stress vs Strain at Midpoint')
 plt.grid(True)
 plt.legend()
 plt.tight_layout()
-plt.show()g
+plt.show()
